@@ -39,7 +39,7 @@ CREATE TABLE `accounts` (
   UNIQUE KEY `account_id_UNIQUE` (`account_id`),
   KEY `parent_account_id` (`parent_account_id`),
   CONSTRAINT `fk_accounts_parent` FOREIGN KEY (`parent_account_id`) REFERENCES `accounts` (`account_id`) ON UPDATE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=9389 DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=9396 DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1938,7 +1938,7 @@ INSERT INTO `accounts` VALUES (1,'Assets','Assets',NULL,'ASSET',NULL,'CURRENCY',
 (9135,'Expenses:Careless Expenses:Expenses Due to Incomplete Information','Expenses Due to Incomplete Information',979,'EXPENSE','','CURRENCY','INR',33,'F','F','2024-06-05 22:34:21'),
 (9136,'Expenses:Home Expenses:Home Renovation Charges','Home Renovation Charges',8752,'EXPENSE','','CURRENCY','INR',35,'F','F','2024-06-11 17:06:23'),
 (9137,'Assets:Current Assets:Credit Cards','Credit Cards',2,'CASH','','CURRENCY','INR',35,'F','F','2024-06-15 16:13:26'),
-(9138,'Assets:Current Assets:Credit Cards:HDFC Master Card Money Back Plus','HDFC Master Card Money Back Plus',9137,'CASH','','CURRENCY','INR',35,'F','F','2024-06-15 16:16:49'),
+(9138,'Assets:Current Assets:Credit Cards:HDFC Credit Cards - Shared Limit 57000:HDFC Master Card Money Back Plus','HDFC Master Card Money Back Plus',9393,'CASH','','CURRENCY','INR',35,'F','F','2024-06-15 16:16:49'),
 (9139,'Income:Malpractice:Money Transfer Malpractice','Money Transfer Malpractice',1301,'INCOME','','CURRENCY','INR',35,'F','F','2024-06-16 14:02:15'),
 (9140,'Assets:Receivable Assets:Service Charges:Development Works:Application Development Works:Android Application Development Works:CoreWind Bh Work','CoreWind Bh Work',124,'RECEIVABLE','','CURRENCY','INR',36,'F','F','2024-06-25 09:59:42'),
 (9141,'Assets:Receivable Assets:Service Charges:Development Works:Application Development Works:Android Application Development Works:CoreWind Bh Work:Transportation','Transportation',9140,'RECEIVABLE','','CURRENCY','INR',36,'F','F','2024-06-25 10:00:30'),
@@ -2136,11 +2136,10 @@ INSERT INTO `accounts` VALUES (1,'Assets','Assets',NULL,'ASSET',NULL,'CURRENCY',
 (9337,'Expenses:Clothes:Clothes - Storage Accessories','Clothes - Storage Accessories',387,'EXPENSE','','CURRENCY','INR',52,'F','F','2026-10-05 14:29:55'),
 (9338,'Expenses:Home Expenses:Home Agriculture','Home Agriculture',8752,'EXPENSE','','CURRENCY','INR',52,'F','F','2026-10-05 14:31:55'),
 (9339,'Assets:Fixed Assets:Investment Wallets:Paytm - Banee Ishaque K - Gold Wallet','Paytm - Banee Ishaque K - Gold Wallet',9347,'CASH','','CURRENCY','INR',53,'F','F','2026-12-14 11:42:30'),
-(9340,'Assets:Current Assets:Credit Cards:HDFC PayZapp Pixel Credit Card','HDFC PayZapp Pixel Credit Card',9137,'CASH','','CURRENCY','INR',53,'F','F','2026-12-14 13:23:50'),
+(9340,'Assets:Current Assets:Credit Cards:HDFC Credit Cards - Shared Limit 57000:HDFC PayZapp Pixel Credit Card','HDFC PayZapp Pixel Credit Card',9393,'CASH','','CURRENCY','INR',53,'F','F','2026-12-14 13:23:50'),
 (9341,'Expenses:Service Charges:Wallet Load Using Credit Card Charges:Bajaj Pay Wallet Load Using Credit Card Charges - Banee Ishaque K','Bajaj Pay Wallet Load Using Credit Card Charges - Banee Ishaque K',9386,'EXPENSE','','CURRENCY','INR',53,'F','F','2026-12-14 13:23:51'),
 (9343,'Expenses:Home Expenses:Home Renovation Charges:Bombay Electricals, Tanalur','Bombay Electricals, Tanalur',9136,'EXPENSE','','CURRENCY','INR',53,'F','F','2026-12-17 16:13:26'),
 (9344,'Assets:Receivable Assets:People Debits:Farseen Tirur Uber Driver Ernakulam:Farseen Sister Gold Return - Bajaj Personal Loan Banee','Farseen Sister Gold Return - Bajaj Personal Loan Banee',8740,'RECEIVABLE','','CURRENCY','INR',53,'F','F','2026-12-17 16:36:38'),
-(9345,'Assets:Fixed Assets:Electronic Wallets:CheQ:CheQ - Banee Ishaque K','CheQ - Banee Ishaque K',15,'CASH','','CURRENCY','INR',53,'F','F','2026-12-17 17:25:17'),
 (9346,'Assets:Current Assets:Savings Accounts:Bajaj Finserv UPI Wallet - Banee Ishaque K','Bajaj Finserv UPI Wallet - Banee Ishaque K',10,'CASH','','CURRENCY','INR',53,'F','F','2026-12-17 18:25:22'),
 (9347,'Assets:Fixed Assets:Investment Wallets','Investment Wallets',14,'CASH','','CURRENCY','INR',53,'F','F','2026-12-17 23:48:00'),
 (9348,'Assets:Fixed Assets:Electronic Wallets:PayZapp','PayZapp',15,'CASH','','CURRENCY','INR',53,'F','F','2026-12-17 18:48:31'),
@@ -2183,7 +2182,14 @@ INSERT INTO `accounts` VALUES (1,'Assets','Assets',NULL,'ASSET',NULL,'CURRENCY',
 (9385,'Assets:Receivable Assets:People Debits:Farseen Tirur Uber Driver Ernakulam:Farseen Sister Gold Return - Bajaj Personal Loan Banee:EMI 35 - 02/11/2029','EMI 35 - 02/11/2029',9344,'RECEIVABLE','','CURRENCY','INR',53,'F','F','2026-12-17 18:52:46'),
 (9386,'Expenses:Service Charges:Wallet Load Using Credit Card Charges','Wallet Load Using Credit Card Charges',9057,'EXPENSE','','CURRENCY','INR',53,'F','F','2026-12-17 20:05:33'),
 (9387,'Assets:Receivable Assets:Refunds:External UPI Intent Errors','External UPI Intent Errors',819,'RECEIVABLE','','CURRENCY','INR',53,'F','F','2026-12-17 20:54:18'),
-(9388,'Assets:Receivable Assets:Refunds:External UPI Intent Errors:External UPI Wallet with Cashback Wallet Mix Errors','External UPI Wallet with Cashback Wallet Mix Errors',9387,'RECEIVABLE','','CURRENCY','INR',53,'F','F','2026-12-17 20:54:19');
+(9388,'Assets:Receivable Assets:Refunds:External UPI Intent Errors:External UPI Wallet with Cashback Wallet Mix Errors','External UPI Wallet with Cashback Wallet Mix Errors',9387,'RECEIVABLE','','CURRENCY','INR',53,'F','F','2026-12-17 20:54:19'),
+(9389,'Expenses:Service Charges:Credit Cards','Credit Cards',9057,'EXPENSE','','CURRENCY','INR',53,'F','F','2026-12-17 22:28:15'),
+(9390,'Expenses:Service Charges:Credit Cards:Education Fee Transfer Using Credit Card Charges','Education Fee Transfer Using Credit Card Charges',9389,'EXPENSE','','CURRENCY','INR',53,'F','F','2026-12-17 22:28:15'),
+(9391,'Expenses:Service Charges:Credit Cards:Education Fee Transfer Using Credit Card Charges:CheQ Education Fee Transfer Using Credit Card Charges','CheQ Education Fee Transfer Using Credit Card Charges',9390,'EXPENSE','','CURRENCY','INR',53,'F','F','2026-12-17 22:28:16'),
+(9392,'Expenses:Service Charges:Credit Cards:Education Fee Transfer Using Credit Card Charges:HDFC Master Card Money Back Plus - Education Fee Transaction Charges','HDFC Master Card Money Back Plus - Education Fee Transaction Charges',9390,'EXPENSE','','CURRENCY','INR',53,'F','F','2026-12-17 22:28:16'),
+(9393,'Assets:Current Assets:Credit Cards:HDFC Credit Cards - Shared Limit 57000','HDFC Credit Cards - Shared Limit 57000',9137,'CASH','','CURRENCY','INR',53,'F','F','2026-12-17 23:15:28'),
+(9394,'Assets:Current Assets:Credit Cards:HDFC Credit Cards - Shared Limit 57000:Swiggy HDFC Bank Orange CC','Swiggy HDFC Bank Orange CC',9393,'CASH','','CURRENCY','INR',53,'F','F','2026-12-17 23:15:29'),
+(9395,'Assets:Current Assets:Credit Cards:HDFC Credit Cards - Shared Limit 57000:Tata Neu Plus - Rupay CC','Tata Neu Plus - Rupay CC',9393,'CASH','','CURRENCY','INR',53,'F','F','2026-12-17 23:15:29');
 /*!40000 ALTER TABLE `accounts` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!50003 SET @saved_cs_client      = @@character_set_client */ ;
@@ -2469,7 +2475,7 @@ CREATE TABLE `transactionsv2` (
   KEY `idx_to_account_id` (`to_account_id`),
   CONSTRAINT `fk_txv2_from_account` FOREIGN KEY (`from_account_id`) REFERENCES `accounts` (`account_id`) ON UPDATE CASCADE,
   CONSTRAINT `fk_txv2_to_account` FOREIGN KEY (`to_account_id`) REFERENCES `accounts` (`account_id`) ON UPDATE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=66114 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=66123 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -11926,11 +11932,10 @@ INSERT INTO `transactionsv2` VALUES (54009,'2022-03-24 09:15:00','Cre. for Her F
 (66080,'2026-12-13 23:10:00','Initial Balance - Previous 17k (25k - Paid amounts as parts) + 25k (for Insurance of Celery) = 42000',42000,'2026-12-17 16:17:37',53,483,8740,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
 (66081,'2026-12-15 08:55:00','Transfer to Farseen',471000,'2026-12-17 17:25:53',53,8935,9344,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
 (66082,'2026-12-14 12:10:00','UPI-Sirajuddin V - 634899149874',10000,'2026-12-17 17:25:54',53,7719,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
-(66083,'2026-12-14 12:22:00','Credit Card to CheQ - Education Fee',54655,'2026-12-17 17:37:51',53,9138,9345,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
-(66084,'2026-12-14 12:23:00','CheQ Payout to Ismail - Education Fee',54655,'2026-12-17 17:37:52',53,9345,38,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
-(66085,'2026-12-14 12:25:00','UPI-Ismail Transfer - 634844546896',25000,'2026-12-17 17:25:58',53,38,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
-(66086,'2026-12-14 12:26:00','UPI-Ismail Transfer - 634833552379',25000,'2026-12-17 17:25:59',53,38,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
-(66087,'2026-12-14 12:27:00','UPI-Ismail Transfer - 634862550735',4655,'2026-12-17 17:26:00',53,38,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66083,'2026-12-14 13:21:00','Credit Card to Ismail - Education Fee Transfer (CheQ service, fee retained 634.05)',54655,'2026-12-18 03:59:10',53,9138,38,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66085,'2026-12-14 20:00:00','UPI-Ismail Transfer - 634844546896',25000,'2026-12-18 03:59:12',53,38,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66086,'2026-12-14 20:01:00','UPI-Ismail Transfer - 634833552379',25000,'2026-12-18 03:59:13',53,38,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66087,'2026-12-14 20:02:00','UPI-Ismail Transfer - 634862550735',4655,'2026-12-18 03:59:14',53,38,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
 (66088,'2026-12-15 08:50:00','UPI-Mobikwik Withdrawal - 259762386636',500,'2026-12-17 17:26:58',53,8810,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
 (66089,'2026-12-15 09:15:00','UPI-Mohammed Sadiq M T - 671534651741',2100,'2026-12-17 17:26:59',53,8793,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
 (66090,'2026-12-15 09:20:00','UPI-Amazon Pay Load - 671550180723',100,'2026-12-17 17:27:00',53,8935,9327,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
@@ -11956,7 +11961,16 @@ INSERT INTO `transactionsv2` VALUES (54009,'2022-03-24 09:15:00','Cre. for Her F
 (66110,'2026-12-14 11:41:00','Airtel Recharge 299 - Banee (Gift Part 25)',25,'2026-12-18 00:46:35',53,9328,882,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
 (66111,'2026-12-13 23:15:00','Initial Balance - 1L for Textile Shop + 50k for Textile Shop = 1.5L',150000,'2026-12-18 00:54:59',53,483,8793,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
 (66112,'2026-12-13 23:20:00','Initial Balance',3000,'2026-12-18 01:13:11',53,483,3961,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
-(66113,'2026-12-17 20:00:00','UPI-Hisham Return - 008598986793',500,'2026-12-18 03:09:12',53,688,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
+(66113,'2026-12-17 20:00:00','UPI-Hisham Return - 008598986793',500,'2026-12-18 03:09:12',53,688,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66114,'2026-12-14 13:21:00','CheQ Fee (55,289.05 - 54,655)',634.05,'2026-12-18 03:59:15',53,9138,9391,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66115,'2026-12-14 13:21:00','Credit Card Education Fee Transaction Charge',552.89,'2026-12-18 03:59:16',53,9138,9392,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66116,'2026-12-14 13:21:00','GST 18% on Education Fee Transaction Charge (552.89 x 18%)',99.52,'2026-12-18 03:59:17',53,9138,9171,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66117,'2026-12-14 13:22:00','CheQ Education Fee - Farseen Responsibility',634.05,'2026-12-18 03:59:55',53,9391,9344,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66118,'2026-12-14 13:22:00','Education Fee Transaction Charge - Farseen Responsibility',552.89,'2026-12-18 03:59:56',53,9392,9344,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66119,'2026-12-14 13:22:00','GST on Education Fee - Farseen Responsibility',99.52,'2026-12-18 03:59:57',53,9171,9344,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66120,'2026-12-13 23:25:00','Initial Balance',0.25,'2026-12-18 04:46:11',53,9394,483,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66121,'2026-12-13 23:26:00','Initial Balance',185,'2026-12-18 04:46:12',53,9395,483,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66122,'2026-12-13 23:27:00','Initial Balance',614,'2026-12-18 04:46:13',53,9340,483,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
 /*!40000 ALTER TABLE `transactionsv2` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -12068,4 +12082,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-17 22:20:36
+-- Dump completed on 2026-12-18  5:42:37
