@@ -39,7 +39,7 @@ CREATE TABLE `accounts` (
   UNIQUE KEY `account_id_UNIQUE` (`account_id`),
   KEY `parent_account_id` (`parent_account_id`),
   CONSTRAINT `fk_accounts_parent` FOREIGN KEY (`parent_account_id`) REFERENCES `accounts` (`account_id`) ON UPDATE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=9396 DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=9397 DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -391,16 +391,16 @@ INSERT INTO `accounts` VALUES (1,'Assets','Assets',NULL,'ASSET',NULL,'CURRENCY',
 (371,'Expenses:Auto Mobiles:Bike:Parking Fee','Parking Fee',369,'EXPENSE',NULL,'CURRENCY','INR',0,'F','F',NULL),
 (372,'Expenses:Auto Mobiles:Bike:Petrol Charges','Petrol Charges',369,'EXPENSE',NULL,'CURRENCY','INR',0,'F','F',NULL),
 (373,'Expenses:Auto Mobiles:Bike:Repair','Repair',369,'EXPENSE',NULL,'CURRENCY','INR',0,'F','F',NULL),
-(374,'Expenses:Banking Services','Banking Services',344,'EXPENSE',NULL,'CURRENCY','INR',0,'F','T',NULL),
-(375,'Expenses:Banking Services:Savings Accounts','Savings Accounts',374,'EXPENSE',NULL,'CURRENCY','INR',0,'F','T',NULL),
-(376,'Expenses:Banking Services:Savings Accounts:PNB Tirur','PNB Tirur',375,'EXPENSE',NULL,'CURRENCY','INR',0,'F','T',NULL),
-(377,'Expenses:Banking Services:Savings Accounts:PNB Tirur:ATM','ATM',376,'EXPENSE',NULL,'CURRENCY','INR',0,'F','F',NULL),
-(378,'Expenses:Banking Services:Savings Accounts:PNB Tirur:ATM:Over Usage Penalties','Over Usage Penalties',377,'EXPENSE',NULL,'CURRENCY','INR',0,'F','F',NULL),
-(379,'Expenses:Banking Services:Savings Accounts:PNB Tirur:Balance Shortfall Penalties','Balance Shortfall Penalties',376,'EXPENSE',NULL,'CURRENCY','INR',0,'F','F',NULL),
-(380,'Expenses:Banking Services:Savings Accounts:PNB Tirur:Net Banking Services','Net Banking Services',376,'EXPENSE',NULL,'CURRENCY','INR',0,'F','T',NULL),
-(381,'Expenses:Banking Services:Savings Accounts:PNB Tirur:Net Banking Services:IMPS','IMPS',380,'EXPENSE',NULL,'CURRENCY','INR',0,'F','F',NULL),
-(382,'Expenses:Banking Services:Savings Accounts:PNB Tirur:Net Banking Services:NEFT','NEFT',380,'EXPENSE',NULL,'CURRENCY','INR',0,'F','F',NULL),
-(383,'Expenses:Banking Services:Savings Accounts:PNB Tirur:SMS Alerts','SMS Alerts',376,'EXPENSE',NULL,'CURRENCY','INR',0,'F','F',NULL),
+(374,'Expenses:Banking Service Charges','Banking Service Charges',344,'EXPENSE','','CURRENCY','INR',0,'F','T',NULL),
+(375,'Expenses:Banking Service Charges:Savings Account Charges','Savings Account Charges',374,'EXPENSE','','CURRENCY','INR',0,'F','T',NULL),
+(376,'Expenses:Banking Service Charges:Savings Account Charges:PNB Tirur','PNB Tirur',375,'EXPENSE','','CURRENCY','INR',0,'F','T',NULL),
+(377,'Expenses:Banking Service Charges:Savings Account Charges:PNB Tirur:ATM','ATM',376,'EXPENSE','','CURRENCY','INR',0,'F','F',NULL),
+(378,'Expenses:Banking Service Charges:Savings Account Charges:PNB Tirur:ATM:Over Usage Penalties','Over Usage Penalties',377,'EXPENSE','','CURRENCY','INR',0,'F','F',NULL),
+(379,'Expenses:Banking Service Charges:Savings Account Charges:PNB Tirur:Balance Shortfall Penalties','Balance Shortfall Penalties',376,'EXPENSE','','CURRENCY','INR',0,'F','F',NULL),
+(380,'Expenses:Banking Service Charges:Savings Account Charges:PNB Tirur:Net Banking Services','Net Banking Services',376,'EXPENSE','','CURRENCY','INR',0,'F','T',NULL),
+(381,'Expenses:Banking Service Charges:Savings Account Charges:PNB Tirur:Net Banking Services:IMPS','IMPS',380,'EXPENSE','','CURRENCY','INR',0,'F','F',NULL),
+(382,'Expenses:Banking Service Charges:Savings Account Charges:PNB Tirur:Net Banking Services:NEFT','NEFT',380,'EXPENSE','','CURRENCY','INR',0,'F','F',NULL),
+(383,'Expenses:Banking Service Charges:Savings Account Charges:PNB Tirur:SMS Alerts','SMS Alerts',376,'EXPENSE','','CURRENCY','INR',0,'F','F',NULL),
 (384,'Expenses:Books','Books',344,'EXPENSE',NULL,'CURRENCY','INR',0,'F','F',NULL),
 (385,'Expenses:Charity','Charity',344,'EXPENSE',NULL,'CURRENCY','INR',0,'F','F',NULL),
 (386,'Expenses:Childcare','Childcare',344,'EXPENSE',NULL,'CURRENCY','INR',0,'F','F',NULL),
@@ -635,7 +635,7 @@ INSERT INTO `accounts` VALUES (1,'Assets','Assets',NULL,'ASSET',NULL,'CURRENCY',
 (814,'Assets:Receivable Assets:Service Charges:Development Works:Application Development Works:Android Application Development Works:Sharafudheen Tirurangadi Lottery Work:Foods:Lunch:Transportation:Private:Bike','Bike',813,'RECEIVABLE','','CURRENCY','INR',12,'F','F','2018-12-30 12:56:22'),
 (815,'Assets:Receivable Assets:Service Charges:Development Works:Application Development Works:Android Application Development Works:Sharafudheen Tirurangadi Lottery Work:Foods:Lunch:Transportation:Private:Bike:Jerin 2 Stroke','Jerin 2 Stroke',814,'RECEIVABLE','','CURRENCY','INR',12,'F','F','2018-12-30 12:56:41'),
 (816,'Assets:Receivable Assets:People Debits:Sadique S 7 Civil Cochin College Valanchery','Sadique S 7 Civil Cochin College Valanchery',23,'RECEIVABLE','','CURRENCY','INR',12,'F','F','2018-12-30 13:07:42'),
-(817,'Expenses:Banking Services:Savings Accounts:PNB Tirur:ATM:Unknown Penalty','Unknown Penalty',377,'EXPENSE','','CURRENCY','INR',12,'F','F','2018-12-30 13:14:48'),
+(817,'Expenses:Banking Service Charges:Savings Account Charges:PNB Tirur:ATM:Unknown Penalty','Unknown Penalty',377,'EXPENSE','','CURRENCY','INR',12,'F','F','2018-12-30 13:14:48'),
 (819,'Assets:Receivable Assets:Refunds','Refunds',22,'RECEIVABLE','','CURRENCY','INR',12,'F','F','2018-12-30 13:51:42'),
 (820,'Assets:Current Assets:Savings Accounts:Temporary, Asees S 7 Civil Cochin College Valanchery','Temporary, Asees S 7 Civil Cochin College Valanchery',10,'BANK','','CURRENCY','INR',12,'F','F','2018-12-30 13:55:09'),
 (821,'Assets:Current Assets:Savings Accounts:Temporary, Sadique S 7 Civil Cochin College Valanchery','Temporary, Sadique S 7 Civil Cochin College Valanchery',10,'BANK','','CURRENCY','INR',12,'F','F','2018-12-30 13:58:57'),
@@ -981,7 +981,7 @@ INSERT INTO `accounts` VALUES (1,'Assets','Assets',NULL,'ASSET',NULL,'CURRENCY',
 (1661,'Expenses:Food','Food',344,'EXPENSE','','CURRENCY','INR',13,'F','F','2019-11-22 03:30:43'),
 (1671,'Income:Rewards:Healthify','Healthify',678,'INCOME','','CURRENCY','INR',13,'F','F','2019-11-22 03:42:30'),
 (1681,'Expenses:Education:B Tech Computer Science:Kerala Technical University:Registration Fee:Course Repeatation','Course Repeatation',407,'EXPENSE','','CURRENCY','INR',13,'F','F','2019-11-29 12:13:15'),
-(1691,'Expenses:Banking Services:Savings Accounts:PNB Tirur:ATM:Annual Maintenance Charges','Annual Maintenance Charges',377,'EXPENSE','','CURRENCY','INR',13,'F','F','2019-11-29 13:25:21'),
+(1691,'Expenses:Banking Service Charges:Savings Account Charges:PNB Tirur:ATM:Annual Maintenance Charges','Annual Maintenance Charges',377,'EXPENSE','','CURRENCY','INR',13,'F','F','2019-11-29 13:25:21'),
 (1701,'Assets:Receivable Assets:Service Charges:Development Works:Application Development Works:Android Application Development Works:Academic Projects, Red Team Hacker Academy, Pathadipalam','Academic Projects, Red Team Hacker Academy, Pathadipalam',124,'RECEIVABLE','','CURRENCY','INR',13,'F','F','2019-11-29 13:29:09'),
 (1711,'Assets:Receivable Assets:Service Charges:Development Works:Application Development Works:Android Application Development Works:Academic Projects, Red Team Hacker Academy, Pathadipalam:Metra, BCA in Cloud Technology, Saniya & Devika Team','Metra, BCA in Cloud Technology, Saniya & Devika Team',1701,'RECEIVABLE','','CURRENCY','INR',13,'F','F','2019-11-29 13:30:06'),
 (1721,'Assets:Receivable Assets:Service Charges:Development Works:Application Development Works:Android Application Development Works:Academic Projects, Red Team Hacker Academy, Pathadipalam:Metra, BCA in Cloud Technology, Saniya & Devika Team:Transportatio','Transportation',1711,'RECEIVABLE','','CURRENCY','INR',13,'F','F','2019-11-29 13:30:19'),
@@ -1134,7 +1134,7 @@ INSERT INTO `accounts` VALUES (1,'Assets','Assets',NULL,'ASSET',NULL,'CURRENCY',
 (3291,'Expenses:room:rent','rent',2441,'EXPENSE','','CURRENCY','INR',61,'F','F','2020-03-16 11:43:19'),
 (3301,'Expenses:room:electricity bill','electricity bill',2441,'EXPENSE','','CURRENCY','INR',61,'F','F','2020-03-16 11:43:31'),
 (3311,'Assets:Recievable assets:el juri','el juri',2271,'ASSET','','CURRENCY','INR',61,'F','F','2020-03-16 11:44:38'),
-(3321,'Expenses:Banking Services:Savings Accounts:SIB Tanalur','SIB Tanalur',375,'EXPENSE','','CURRENCY','INR',13,'F','F','2020-03-19 13:52:39'),
+(3321,'Expenses:Banking Service Charges:Savings Account Charges:SIB Tanalur','SIB Tanalur',375,'EXPENSE','','CURRENCY','INR',13,'F','F','2020-03-19 13:52:39'),
 (3331,'Assets:Current Assets:Savings Accounts:SIB Tanalur','SIB Tanalur',10,'BANK','','CURRENCY','INR',13,'F','F','2020-03-19 13:54:50'),
 (3341,'Assets:Receivable Assets:People Debits:Manuppa Youth League Jaram','Manuppa Youth League Jaram',23,'RECEIVABLE','','CURRENCY','INR',13,'F','F','2020-03-19 13:56:45'),
 (3351,'Assets:Receivable Assets:People Debits:Umar Ali Jaram','Umar Ali Jaram',23,'RECEIVABLE','','CURRENCY','INR',13,'F','F','2020-03-19 14:35:49'),
@@ -1172,7 +1172,7 @@ INSERT INTO `accounts` VALUES (1,'Assets','Assets',NULL,'ASSET',NULL,'CURRENCY',
 (3681,'Assets:Receivable Assets:People Debits:Mufeed Jaram','Mufeed Jaram',23,'RECEIVABLE','','CURRENCY','INR',13,'F','F','2020-03-29 14:45:21'),
 (3691,'Assets:Receivable Assets:Service Charges:Accessories:Cell Phone Recharges','Cell Phone Recharges',3651,'RECEIVABLE','','CURRENCY','INR',13,'F','F','2020-03-29 19:51:46'),
 (3692,'Assets:Receivable Assets:People Debits:Mayamutti Haji Jaram','Mayamutti Haji Jaram',23,'RECEIVABLE','','CURRENCY','INR',13,'F','F','2020-03-29 19:53:27'),
-(3693,'Expenses:Banking Services:Savings Accounts:SIB Tanalur:ATM Charge','ATM Charge',3321,'EXPENSE','','CURRENCY','INR',13,'F','F','2020-03-29 19:56:51'),
+(3693,'Expenses:Banking Service Charges:Savings Account Charges:SIB Tanalur:ATM Charge','ATM Charge',3321,'EXPENSE','','CURRENCY','INR',13,'F','F','2020-03-29 19:56:51'),
 (3694,'Assets:Receivable Assets:People Debits:MYL K T Jaram:Sharafu Kada Road Inaguration','Sharafu Kada Road Inaguration',2951,'RECEIVABLE','','CURRENCY','INR',13,'F','F','2020-04-01 21:33:51'),
 (3701,'Assets:Receivable Assets:Service Charges:Development Works:Application Development Works:Android & iOS Application Development Works','Android & iOS Application Development Works',123,'RECEIVABLE','','CURRENCY','INR',13,'F','F','2020-04-09 03:11:09'),
 (3711,'Assets:Receivable Assets:Service Charges:Development Works:Application Development Works:Android & iOS Application Development Works:ClickOnce By Siddique FinPro Solutions','ClickOnce By Siddique FinPro Solutions',3701,'RECEIVABLE','','CURRENCY','INR',13,'F','F','2020-04-09 03:11:40'),
@@ -1382,9 +1382,9 @@ INSERT INTO `accounts` VALUES (1,'Assets','Assets',NULL,'ASSET',NULL,'CURRENCY',
 (5849,'Expenses:Politics:IUML Jaram:Food Expenses','Food Expenses',460,'EXPENSE','','CURRENCY','INR',15,'F','F','2021-11-10 20:08:48'),
 (5859,'Assets:Receivable Assets:People Debits:MYL K T Jaram:DIstrict Committee Working Fund Collection Nov. 2021','DIstrict Committee Working Fund Collection Nov. 2021',2951,'RECEIVABLE','','CURRENCY','INR',15,'F','F','2021-11-21 20:25:25'),
 (5869,'Assets:Receivable Assets:People Debits:MYL K T Jaram:Rs. 20 Challenge for CAA/NRC Cases','Rs. 20 Challenge for CAA/NRC Cases',2951,'RECEIVABLE','','CURRENCY','INR',15,'F','F','2021-11-21 20:35:57'),
-(5879,'Expenses:Banking Services:Savings Accounts:CSB Calicut - Edapt Malappuram ','CSB Calicut - Edapt Malappuram',375,'EXPENSE','','CURRENCY','INR',15,'F','F','2021-11-21 21:00:09'),
-(5889,'Expenses:Banking Services:Savings Accounts:CSB Calicut - Edapt Malappuram:Net Banking Charges','Net Banking Charges',5879,'EXPENSE','','CURRENCY','INR',15,'F','F','2021-11-21 21:01:02'),
-(5899,'Expenses:Banking Services:Savings Accounts:CSB Calicut - Edapt Malappuram:Net Banking Charges:NEFT','NEFT',5889,'EXPENSE','','CURRENCY','INR',15,'F','F','2021-11-21 21:01:12'),
+(5879,'Expenses:Banking Service Charges:Savings Account Charges:CSB Calicut - Edapt Malappuram','CSB Calicut - Edapt Malappuram',375,'EXPENSE','','CURRENCY','INR',15,'F','F','2021-11-21 21:00:09'),
+(5889,'Expenses:Banking Service Charges:Savings Account Charges:CSB Calicut - Edapt Malappuram:Net Banking Charges','Net Banking Charges',5879,'EXPENSE','','CURRENCY','INR',15,'F','F','2021-11-21 21:01:02'),
+(5899,'Expenses:Banking Service Charges:Savings Account Charges:CSB Calicut - Edapt Malappuram:Net Banking Charges:NEFT','NEFT',5889,'EXPENSE','','CURRENCY','INR',15,'F','F','2021-11-21 21:01:12'),
 (5909,'Expenses:Politics:GFC K T Jaram ','GFC K T Jaram',459,'EXPENSE','','CURRENCY','INR',15,'F','F','2021-11-21 21:04:19'),
 (5919,'Assets','Assets',NULL,'ASSET','','CURRENCY','INR',169,'F','T','2022-01-06 03:05:51'),
 (5929,'Equity','Equity',NULL,'EQUITY','','CURRENCY','INR',169,'F','T','2022-01-06 03:05:51'),
@@ -1962,8 +1962,8 @@ INSERT INTO `accounts` VALUES (1,'Assets','Assets',NULL,'ASSET',NULL,'CURRENCY',
 (9160,'Income:Gaming Earnings','Gaming Earnings',338,'INCOME','','CURRENCY','INR',36,'F','F','2024-07-07 23:30:02'),
 (9161,'Income:Gaming Earnings:Paytm Games','Paytm Games',9160,'INCOME','','CURRENCY','INR',36,'F','F','2024-07-07 23:30:14'),
 (9162,'Income:Gaming Earnings:Paytm Games:Paytm Poker','Paytm Poker',9161,'INCOME','','CURRENCY','INR',36,'F','F','2024-07-07 23:30:24'),
-(9163,'Expenses:Banking Services:Savings Accounts:KGB Mother Tanalur','KGB Mother Tanalur',375,'EXPENSE','','CURRENCY','INR',36,'F','F','2024-07-07 23:40:56'),
-(9164,'Expenses:Banking Services:Savings Accounts:KGB Mother Tanalur:SMS Charges','SMS Charges',9163,'EXPENSE','','CURRENCY','INR',36,'F','F','2024-07-07 23:41:12'),
+(9163,'Expenses:Banking Service Charges:Savings Account Charges:KGB Mother Tanalur','KGB Mother Tanalur',375,'EXPENSE','','CURRENCY','INR',36,'F','F','2024-07-07 23:40:56'),
+(9164,'Expenses:Banking Service Charges:Savings Account Charges:KGB Mother Tanalur:SMS Charges','SMS Charges',9163,'EXPENSE','','CURRENCY','INR',36,'F','F','2024-07-07 23:41:12'),
 (9165,'Assets:Fixed Assets:Gaming Wallets:Adda52 Poker','Adda52 Poker',4191,'CASH','','CURRENCY','INR',36,'F','F','2024-07-16 16:25:51'),
 (9166,'Assets:Fixed Assets:Gaming Wallets:Adda52 Poker:Deposit Wallet - Adda52 Poker','Deposit Wallet - Adda52 Poker',9165,'CASH','','CURRENCY','INR',36,'F','F','2024-07-16 16:27:37'),
 (9167,'Assets:Fixed Assets:Gaming Wallets:Adda52 Poker:Winning Wallet - Adda52 Poker','Winning Wallet - Adda52 Poker',9165,'CASH','','CURRENCY','INR',36,'F','F','2024-07-16 16:27:52'),
@@ -2047,7 +2047,7 @@ INSERT INTO `accounts` VALUES (1,'Assets','Assets',NULL,'ASSET',NULL,'CURRENCY',
 (9247,'Assets:Receivable Assets:Service Charges:Development Works:Web Development Works:Web Application Development Works:Luzid Craft Works:Lexotic Real Estate Website - Luzid Craft Work','Lexotic Real Estate Website - Luzid Craft Work',9245,'RECEIVABLE','','CURRENCY','INR',38,'F','F','2024-11-18 13:29:02'),
 (9248,'Assets:Receivable Assets:Service Charges:Development Works:Mentoring Works','Mentoring Works',122,'RECEIVABLE','','CURRENCY','INR',38,'F','F','2024-11-18 13:29:51'),
 (9249,'Assets:Receivable Assets:Service Charges:Development Works:Mentoring Works:Luzid Craft Mentoring Works','Luzid Craft Mentoring Works',9248,'RECEIVABLE','','CURRENCY','INR',38,'F','F','2024-11-18 13:30:12'),
-(9250,'Expenses:Banking Services:Savings Accounts:Airtel Payments Bank - Banee K','Airtel Payments Bank - Banee K',375,'EXPENSE','','CURRENCY','INR',38,'F','F','2024-11-18 14:19:29'),
+(9250,'Expenses:Banking Service Charges:Savings Account Charges:Airtel Payments Bank - Banee K','Airtel Payments Bank - Banee K',375,'EXPENSE','','CURRENCY','INR',38,'F','F','2024-11-18 14:19:29'),
 (9251,'Assets:Receivable Assets:People Debits:Shamsudheen Reaal MLM Work','Shamsudheen Reaal MLM Work',23,'RECEIVABLE','','CURRENCY','INR',38,'F','F','2024-11-18 14:30:14'),
 (9252,'Income:Interests:Money Lending Intrests:Farseen 17k for Faheem Credit Crad Bill of 17k','Farseen 17k for Faheem Credit Crad Bill of 17k',9211,'INCOME','','CURRENCY','INR',38,'F','F','2024-11-18 15:17:00'),
 (9253,'Income:Money Lending Charges:Farseen 17k for Faheem Credit Crad Bill of 17k','Farseen 17k for Faheem Credit Crad Bill of 17k',9216,'INCOME','','CURRENCY','INR',38,'F','F','2024-11-18 15:18:16'),
@@ -2189,7 +2189,8 @@ INSERT INTO `accounts` VALUES (1,'Assets','Assets',NULL,'ASSET',NULL,'CURRENCY',
 (9392,'Expenses:Service Charges:Credit Cards:Education Fee Transfer Using Credit Card Charges:HDFC Master Card Money Back Plus - Education Fee Transaction Charges','HDFC Master Card Money Back Plus - Education Fee Transaction Charges',9390,'EXPENSE','','CURRENCY','INR',53,'F','F','2026-12-17 22:28:16'),
 (9393,'Assets:Current Assets:Credit Cards:HDFC Credit Cards - Shared Limit 57000','HDFC Credit Cards - Shared Limit 57000',9137,'CASH','','CURRENCY','INR',53,'F','F','2026-12-17 23:15:28'),
 (9394,'Assets:Current Assets:Credit Cards:HDFC Credit Cards - Shared Limit 57000:Swiggy HDFC Bank Orange CC','Swiggy HDFC Bank Orange CC',9393,'CASH','','CURRENCY','INR',53,'F','F','2026-12-17 23:15:29'),
-(9395,'Assets:Current Assets:Credit Cards:HDFC Credit Cards - Shared Limit 57000:Tata Neu Plus - Rupay CC','Tata Neu Plus - Rupay CC',9393,'CASH','','CURRENCY','INR',53,'F','F','2026-12-17 23:15:29');
+(9395,'Assets:Current Assets:Credit Cards:HDFC Credit Cards - Shared Limit 57000:Tata Neu Plus - Rupay CC','Tata Neu Plus - Rupay CC',9393,'CASH','','CURRENCY','INR',53,'F','F','2026-12-17 23:15:29'),
+(9396,'Expenses:Banking Service Charges:Savings Account Charges:HDFC Guzty Salary A/C Charges','HDFC Guzty Salary A/C Charges',375,'EXPENSE','','CURRENCY','INR',53,'F','F','2026-12-19 17:07:28');
 /*!40000 ALTER TABLE `accounts` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!50003 SET @saved_cs_client      = @@character_set_client */ ;
@@ -2475,7 +2476,7 @@ CREATE TABLE `transactionsv2` (
   KEY `idx_to_account_id` (`to_account_id`),
   CONSTRAINT `fk_txv2_from_account` FOREIGN KEY (`from_account_id`) REFERENCES `accounts` (`account_id`) ON UPDATE CASCADE,
   CONSTRAINT `fk_txv2_to_account` FOREIGN KEY (`to_account_id`) REFERENCES `accounts` (`account_id`) ON UPDATE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=66149 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=66168 DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -11996,7 +11997,26 @@ INSERT INTO `transactionsv2` VALUES (54009,'2022-03-24 09:15:00','Cre. for Her F
 (66145,'2026-12-18 10:50:00','UPI-Google India - 157971793526',1,'2026-12-18 15:25:50',53,8778,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
 (66146,'2026-12-18 10:55:00','UPI-BPay - 008638394073',100,'2026-12-18 15:25:51',53,8935,9346,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
 (66147,'2026-12-18 11:00:00','UPI-BPay Withdrawal - 635294704625',100,'2026-12-18 15:25:52',53,9346,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
-(66148,'2026-12-18 17:14:00','Cash from Hisham',500,'2026-12-18 17:26:07',53,688,6,1,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
+(66148,'2026-12-18 17:14:00','Cash from Hisham',500,'2026-12-18 17:26:07',53,688,6,1,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66149,'2026-12-18 11:05:00','RTGS Chgs Brn Incl GST 15-12-2026 - 2735236861810',23.6,'2026-12-19 17:07:38',53,8935,9396,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66150,'2026-12-18 11:10:00','Cash to Rinshad for Transfer (500)',500,'2026-12-19 17:07:39',53,6,9219,1,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66151,'2026-12-18 11:15:00','UPI-Muhammed Rinshad PP - 635229134244',500,'2026-12-19 17:07:40',53,9219,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66152,'2026-12-19 09:05:00','Cash to Ismail for Transfer (500)',500,'2026-12-19 17:07:40',53,6,38,1,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66153,'2026-12-19 09:10:00','UPI-Ismail Transfer - 635366765521',500,'2026-12-19 17:07:41',53,38,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66154,'2026-12-19 09:15:00','UPI-BPay - 223226462358',1000,'2026-12-19 17:07:42',53,8935,9346,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66155,'2026-12-19 09:20:00','UPI-BPay Withdrawal - 635312270834',1000,'2026-12-19 17:07:43',53,9346,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66156,'2026-12-19 09:25:00','UPI-PayZapp - 620490143752',1000,'2026-12-19 17:07:44',53,8935,9190,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66157,'2026-12-19 09:30:00','UPI-PayZapp Withdrawal - 484722600754',1000,'2026-12-19 17:07:45',53,9190,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66158,'2026-12-19 09:35:00','UPI-Amazon Pay - 620490260334',1000,'2026-12-19 17:07:46',53,8935,9327,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66159,'2026-12-19 09:40:00','UPI-One97 - 510084253536',20,'2026-12-19 17:07:47',53,8771,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66160,'2026-12-19 09:45:00','UPI-Amazon Pay Withdrawal - 671991863956',1000,'2026-12-19 17:07:48',53,9327,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66161,'2026-12-19 09:50:00','UPI-Mobikwik - 620492252554',1000,'2026-12-19 17:07:49',53,8935,8810,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66162,'2026-12-19 09:55:00','UPI-Mobikwik Withdrawal - 164051547276',1000,'2026-12-19 17:07:50',53,8810,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66163,'2026-12-19 10:00:00','UPI-BPay - 620492337244',1000,'2026-12-19 17:07:51',53,8935,9346,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66164,'2026-12-19 10:05:00','UPI-BPay Withdrawal - 635331168388',1000,'2026-12-19 17:07:52',53,9346,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66165,'2026-12-19 10:10:00','UPI-PayZapp - 620492508714',1000,'2026-12-19 17:07:53',53,8935,9190,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66166,'2026-12-19 10:15:00','UPI-One97 - 520739113536',20,'2026-12-19 17:07:54',53,8771,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(66167,'2026-12-19 10:20:00','UPI-PayZapp Withdrawal - 525233824348',1000,'2026-12-19 17:07:55',53,9190,8935,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
 /*!40000 ALTER TABLE `transactionsv2` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -12108,4 +12128,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-18 13:08:31
+-- Dump completed on 2026-12-19 12:37:09
